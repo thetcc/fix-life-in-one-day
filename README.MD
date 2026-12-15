@@ -1,5 +1,7 @@
 # 醒日 · 一日重启人生 (Awakened Day / Life Reset One Day)
 
+[![License](https://img.shields.io/badge/License-Apache_2.0-3B6E52.svg)](./LICENSE)
+
 基于 Dan Koe 文章《How to Fix Your Entire Life in 1 Day》理念打造的原生 Android 应用。
 定位为**“身份重塑与人生方向校准手账”**——不是一份装满 20 件事的待办清单，而是用 1 天时间梳理现状、建立个人规则，之后每天聚焦 2–3 件关键小事、随时保持清醒觉察的轻量个人操作系统。
 
@@ -106,3 +108,9 @@ app/src/
    ./gradlew assembleRelease
    ```
    产物位于：`app/build/outputs/apk/release/app-release.apk`。
+
+---
+
+## 5. 开源协议
+
+本项目基于 **[Apache License 2.0](./LICENSE)** 开源。你可以自由学习、修改与分发，但需保留原始版权与许可声明，修改文件需注明改动，且未经许可不得使用「醒日」名称或商标进行背书。
